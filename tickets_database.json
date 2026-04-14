@@ -1,0 +1,96 @@
+[
+  {
+    "id": "TKT-2026-C2E437",
+    "user_name": "Itzel Cruz",
+    "user_email": "vivi.cruz021203@gmail.com",
+    "company_name": "Mappit",
+    "issue_category": "desconexion",
+    "issue_category_label": "Desconexión",
+    "priority": "high",
+    "priority_label": "Alta",
+    "description": "Mi unidad no esta en línea",
+    "status": "resolved",
+    "attachments": [
+      {
+        "filename": "CASO C-21 TF OFFSET.png",
+        "path": "uploads\\TKT-2026-C2E437_CASO C-21 TF OFFSET.png"
+      }
+    ],
+    "created_at": "2026-04-14T10:51:33.407179",
+    "updated_at": "2026-04-14T10:52:54.053669",
+    "resolved_at": "2026-04-14T10:52:54.053669",
+    "resolution_notes": "Se aplico un reseet a su unidad",
+    "resolved_by": "Viviana"
+  },
+  {
+    "id": "TKT-2026-6C6F99",
+    "user_name": "Sebastian",
+    "user_email": "vivi.cruz021203@gmail.com",
+    "company_name": "Mappit",
+    "issue_category": "problemas_acceso",
+    "issue_category_label": "Problemas de acceso",
+    "priority": "medium",
+    "priority_label": "Media",
+    "description": "No recuerdo mi contraseña, pueden apoyarme con eso",
+    "status": "open",
+    "attachments": [
+      {
+        "filename": "GEOCERCA EFFORM CDMX.png",
+        "path": "uploads\\TKT-2026-6C6F99_GEOCERCA EFFORM CDMX.png"
+      }
+    ],
+    "created_at": "2026-04-14T11:04:03.692685",
+    "updated_at": "2026-04-14T11:04:03.694011",
+    "resolved_at": null,
+    "resolution_notes": "",
+    "resolved_by": ""
+  },
+  {
+    "id": "TKT-2026-993AD8",
+    "user_name": "Emmanuel",
+    "user_email": "vivi.cruz021203@gmail.com",
+    "user_phone": "4272438833",
+    "company_name": "Mappit",
+    "issue_category": "geocercas",
+    "issue_category_label": "Geocercas",
+    "priority": "medium",
+    "priority_label": "Media",
+    "description": "Me gustaria tener una reunión para puntear mis Geocercas",
+    "status": "resolved",
+    "attachments": [
+      {
+        "filename": "ilustr.png",
+        "path": "uploads\\TKT-2026-993AD8_ilustr.png"
+      }
+    ],
+    "created_at": "2026-04-14T11:51:18.876212",
+    "updated_at": "2026-04-14T12:48:03.298697",
+    "resolved_at": "2026-04-14T12:48:03.298697",
+    "resolution_notes": "Se genero la reunión para el punteo el día 15 de abril del 2026 a las 11:00",
+    "resolved_by": "Soporte Técnico Mappit"
+  },
+  {
+    "id": "TKT-2026-F4E901",
+    "user_name": "Sebastian",
+    "user_email": "vivi.cruz021203@gmail.com",
+    "user_phone": "4272438833",
+    "company_name": "Mappit",
+    "issue_category": "informes",
+    "issue_category_label": "Informes",
+    "priority": "high",
+    "priority_label": "Alta",
+    "description": "Prueba 1",
+    "status": "resolved",
+    "attachments": [
+      {
+        "filename": "image 1.jpeg",
+        "path": "TKT-2026-F4E901_image 1.jpeg"
+      }
+    ],
+    "created_at": "2026-04-14T14:25:37.084119",
+    "updated_at": "2026-04-14T14:27:52.730824",
+    "resolved_at": "2026-04-14T14:27:52.730824",
+    "resolution_notes": "Se resolvio",
+    "resolved_by": "Administrador"
+  }
+]
